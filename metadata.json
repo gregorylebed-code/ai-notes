@@ -1,0 +1,5 @@
+{
+  "name": "QuickNotes AI",
+  "description": "A secure, AI-powered note-taking app with automatic categorization and smart search.",
+  "requestFramePermissions": ["microphone"]
+}
